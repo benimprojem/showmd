@@ -1,6 +1,6 @@
 ---
 
-# 🚀 ShowMD - GitHub Style Live Previewer
+#  ShowMD - GitHub Style Live Previewer
 
 **ShowMD**, yerel bilgisayarınızdaki Markdown (`.md`) dosyalarını GitHub arayüzü kalitesinde görüntülemenizi, yönetmenizi ve dışa aktarmanızı sağlayan hafif (lightweight) bir Python aracıdır.
 
@@ -57,5 +57,6 @@ Program çalışırken terminale aşağıdaki harfleri yazarak komut verebilirsi
 * **Rendering:** Python-Markdown (Extensions: `extra`, `codehilite`, `toc`, `nl2br`)
 * **Frontend:** JavaScript (Async Polling for mtime check)
 * **Styling:** GitHub Markdown CSS v5.2.0
+
 
 ---
